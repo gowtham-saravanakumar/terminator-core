@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: terminator-core-chat
+    runtime: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: TERMINATOR_CKPT
+        value: checkpoints/terminator_core_stage1.pt
+      - key: TERMINATOR_TOKENIZER
+        value: tokenizer/terminator_tokenizer/tokenizer.json

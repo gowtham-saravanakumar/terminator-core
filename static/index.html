@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Terminator-Core // Live Uplink</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="frame">
+    <header class="hud-bar">
+      <div class="hud-id">
+        <span class="hud-dot" id="statusDot"></span>
+        <span class="hud-label">TERMINATOR-CORE</span>
+        <span class="hud-sub">STAGE 1 &middot; LIVE UPLINK</span>
+      </div>
+      <div class="hud-meta" id="hudMeta">connecting&hellip;</div>
+    </header>
+
+    <main class="log" id="log">
+      <div class="log-entry system">
+        <span class="tag">SYS</span>
+        <span class="text">Uplink initializing. Model checkpoint loads on first message.</span>
+      </div>
+    </main>
+
+    <form class="composer" id="composer">
+      <textarea
+        id="prompt"
+        rows="1"
+        placeholder="Transmit..."
+        autocomplete="off"
+      ></textarea>
+      <button type="submit" id="sendBtn">
+        <span>SEND</span>
+      </button>
+    </form>
+  </div>
+
+  <script src="/script.js"></script>
+</body>
+</html>

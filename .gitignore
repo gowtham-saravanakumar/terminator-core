@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+*.bin
+data/corpus.txt
+data/corpus_tokens.bin
